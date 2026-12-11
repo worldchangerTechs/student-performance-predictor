@@ -1,0 +1,58 @@
+{
+  "data_source": "C:\\Users\\Tipape\\Desktop\\bit 413\\docs\\integrated_dataset.csv",
+  "training_mode": "offline_file",
+  "rows_used": 14093,
+  "unique_students": 2392,
+  "train_rows": 11272,
+  "test_rows": 2821,
+  "test_students": 478,
+  "features": [
+    "CATScore",
+    "Gender",
+    "ParentalEducation",
+    "StudyTimeWeekly",
+    "Absences",
+    "Tutoring",
+    "ParentalSupport"
+  ],
+  "gender_encoding": {
+    "0": "Female",
+    "1": "Male"
+  },
+  "target": "Outcome (normalized to Pass/Fail)",
+  "train_outcome_counts": {
+    "fail": 1834,
+    "pass": 9438
+  },
+  "test_outcome_counts": {
+    "fail": 415,
+    "pass": 2406
+  },
+  "test_accuracy": 0.9191775965969514,
+  "test_balanced_accuracy": 0.7980826047331471,
+  "final_train_loss": 0.20335847930300865,
+  "confusion_matrix": {
+    "actual_fail": {
+      "predicted_fail": 260,
+      "predicted_pass": 155
+    },
+    "actual_pass": {
+      "predicted_fail": 73,
+      "predicted_pass": 2333
+    }
+  },
+  "fail_precision": 0.7807807807807807,
+  "fail_recall": 0.6265060240963856,
+  "pass_precision": 0.9377009646302251,
+  "pass_recall": 0.9696591853699086,
+  "odds_ratio_per_10_cat_points_adjusted": 21.270821805170918,
+  "coefficients": {
+    "CATScore": 2.1873530659241247,
+    "Gender": 0.03538517670833167,
+    "ParentalEducation": 0.009290716035755828,
+    "StudyTimeWeekly": 0.4801912988015213,
+    "Absences": -1.7112437043231943,
+    "Tutoring": 0.23160276900698323,
+    "ParentalSupport": 0.3413137872862443
+  }
+}
