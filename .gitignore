@@ -1,0 +1,12 @@
+﻿# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Generated trained models and evaluation metrics
+*.pkl
+grade_class_metrics.json
+pass_fail_metrics.json
+
+# Source datasets / generated data exports
+docs/*.csv
+docs/*.xlsx
